@@ -1,30 +1,30 @@
 export const rulesData = [
     {
         key:1,
-        text:"Problem statements will be revealed on the spot."
+        text:"1. Each team must submit an original and innovative idea based on one of the provided themes for the initial screening round. "
     },
     {
         key:2,
-        text:"Teams must submit a proposed solution for initial screening."
+        text:"2. Continuous evaluation will help determine the top-performing teams for the final round."
     },
     {
         key:3,
-        text:"Progress evaluation will determine the second elimination."
+        text:"3. Participants must bring their own laptops, chargers. "
     },
     {
         key:4,
-        text:"Bring your own laptops and required tools."
+        text:"4. Projects must be original and developed during the hackathon. Any form of plagiarism, pre-built, or previously submitted projects will lead to disqualification."
     },
     {
         key:5,
-        text:"Original work only, no plagiarism or pre-built projects."
+        text:"5. The use of Git for version control is mandatory. "
     },
     {
         key:6,
-        text:"Showcase your coding skills, build innovative solutions, and compete for glory at Hackshetra 25!"
+        text:"6. Mentors and volunteers will be available throughout the event to provide guidance, clarify queries."
     },
-    {
-        key:10,
-        text:"Use of Git is mandatory."
-    },
+    // {
+    //     key:10,
+    //     text:"Use of Git is mandatory."
+    // },
 ]
