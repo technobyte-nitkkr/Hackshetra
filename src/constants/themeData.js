@@ -1,38 +1,30 @@
-export const ThemeData = [
+export const TimelineData = [
     {
-        id: 1,
-        // bgColor: "#F54748",
-        icon: "/AI.png",
-        title: "Artificial Intelligence",
+        key:1,
+        side:"left",
+        initialX:-550,
+        date:"26 Oct 25, 05:00 PM IST",
+        name:"Idea Submission",
+        detail:"Submit the idea in the below given format:",
+        link: {
+        text: "Check format",
+        url: "https://docs.google.com/document/d/1u64UBSkd4l8pbywt-FbdwwFQljZC83DK/edit?tab=t.0",
+        },
     },
     {
-        id: 2,
-        // bgColor: "#7952B3",
-        icon: "/education.png",
-        title: "Education",
+        key:2,
+        side:"right",
+        initialX:550,
+        date:"27 Oct 25, 05:00 PM IST",
+        name:"Progress Evaluation Round",
+        detail:"This will be an offline round where each team’s progress will be evaluated. Based on their performance, shortlisted teams will advance to the final evaluation round."
     },
     {
-        id: 3,
-        // bgColor: "#1597BB",
-        icon: "/health2.png",
-        title: "Health",
+        key:3,
+        side:"left",
+        initialX:-550,
+        date:"28 Oct 25, 09:00 AM IST",
+        name:"Final Evaluation Round",
+        detail:"Presentation and pitch to the judges"
     },
-    {
-        id: 4,
-        // bgColor: "#185ADB",
-        icon: "/web3.png",
-        title: "Web 3",
-    },
-    {
-        id: 5,
-        // bgColor: "#FF616D",
-        icon: "/openInnovation.png",
-        title: "Open Innovation",
-    },
-    {
-        id: 6,
-        // bgColor: "#50e61e",
-        icon: "/arvr.png",
-        title: "AR-VR",
-    }
-];
+]

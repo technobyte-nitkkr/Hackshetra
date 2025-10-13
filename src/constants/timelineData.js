@@ -3,23 +3,27 @@ export const TimelineData = [
         key:1,
         side:"left",
         initialX:-550,
-        date:"26 Feb 25, 05:00 PM IST",
+        date:"26 Oct 25, 05:00 PM IST",
         name:"Idea Submission",
-        detail:"Submit the idea in the below given format: http://bit.ly/434Yvb4"
+        detail:"Submit the idea in the below given format:",
+        link: {
+        text: "Check format",
+        url: "https://docs.google.com/document/d/1u64UBSkd4l8pbywt-FbdwwFQljZC83DK/edit?tab=t.0",
+        },
     },
     {
         key:2,
         side:"right",
         initialX:550,
-        date:"27 Feb 25, 12:00 PM IST",
+        date:"27 Oct 25, 05:00 PM IST",
         name:"Progress Evaluation Round",
-        detail:"This will be a Offline round! You will see the “Enter” button here, once the round is live."
+        detail:"This will be an offline round where each team’s progress will be evaluated. Based on their performance, shortlisted teams will advance to the final evaluation round."
     },
     {
         key:3,
         side:"left",
         initialX:-550,
-        date:"27 Feb 25, 08:00 PM IST",
+        date:"28 Oct 25, 09:00 AM IST",
         name:"Final Evaluation Round",
         detail:"Presentation and pitch to the judges"
     },

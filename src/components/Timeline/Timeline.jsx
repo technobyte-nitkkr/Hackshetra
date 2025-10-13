@@ -2,7 +2,7 @@ import "./Timeline.css";
 import React, { useEffect, useRef } from "react";
 import { motion, useInView, useAnimation } from "framer-motion";
 
-const Card = ({ side, initialX, date, name, detail }) => {
+const Card = ({ side, initialX, date, name, detail, link}) => {
   const ref = useRef(null);
   const isInView = useInView(ref);
 
@@ -39,6 +39,17 @@ const Card = ({ side, initialX, date, name, detail }) => {
           <p className="text-white font-quicksand text-base max-md:text-xs text-center px-2 font-normal leading-6 overflow-clip ">
             {detail}
           </p>
+          {/* Conditional Link */}
+        {link && link.url && (
+    <a
+      href={link.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="mt-2 text-cyan-400 font-semibold hover:underline text-center"
+    >
+      {link.text}
+    </a>
+  )}
         </div>
       </motion.div>
       <div
@@ -63,6 +74,7 @@ export default function Timeline(props) {
             date={item.date}
             name={item.name}
             detail={item.detail}
+            link={item.link}
           />
         ))}
 
