@@ -34,5 +34,17 @@ export const ThemeData = [
         // bgColor: "#50e61e",
         icon: "/arvr.png",
         title: "AR-VR",
+    },
+    {
+        id: 7,
+        // bgColor: "#50e61e",
+        icon: "/Finance.png",
+        title: "Finance",
+    },
+    {
+        id: 8,
+        // bgColor: "#50e61e",
+        icon: "/Sustainability.png",
+        title: "Sustainability",
     }
 ];
